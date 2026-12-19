@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Techbees Consulting Limited - Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFD700",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#0A0A0A",
+                        "card-dark": "#161616",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+
+        .mobile-menu {
+            transition: all 0.3s ease-in-out;
+        }
+
+        .mobile-menu.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .mobile-menu.show {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 glass-nav bg-white/80 dark:bg-black/80 border-b border-slate-200 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2 w-40">
+                <img alt="Tech-Bees Logo" class="h-[100px] w-auto" src="assets/tech_bees.png" />
+            </div>
+
+            <!-- Desktop Navigation Menu -->
+            <div class="hidden md:flex gap-8 items-center justify-center flex-1">
+                <a href="index.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">
+                    Home
+                </a>
+                <a href="solutions-and-services.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">
+                    Solutions & Services
+                </a>
+                <a href="insights.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">
+                    Insights
+                </a>
+                <a href="support-and-engagement.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">
+                    Support & Engagement
+                </a>
+                <a href="connect.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">
+                    Connect
+                </a>
+            </div>
+
+            <!-- Right Spacer for Desktop Centering -->
+            <div class="hidden md:block w-40"></div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn"
+                class="md:hidden p-2 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors">
+                <span class="material-icons-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobile-menu"
+        class="mobile-menu hidden fixed top-16 left-0 right-0 z-40 bg-white dark:bg-card-dark border-b border-slate-200 dark:border-white/10 md:hidden">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-2">
+            <a href="index.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">
+                Home
+            </a>
+            <a href="solutions-and-services.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">
+                Solutions & Services
+            </a>
+            <a href="insights.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">
+                Insights
+            </a>
+            <a href="support-and-engagement.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">
+                Support & Engagement
+            </a>
+            <a href="connect.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">
+                Connect
+            </a>
+        </div>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <div
+        class="fixed bottom-0 left-0 right-0 z-40 glass-nav bg-white/90 dark:bg-black/90 border-t border-slate-200 dark:border-white/10 md:hidden">
+        <div class="flex justify-around items-center h-16 px-6">
+            <a class="flex flex-col items-center gap-1 text-primary hover:text-primary/80 transition-colors"
+                href="index.html">
+                <span class="material-icons-outlined text-xl">home</span>
+                <span class="text-[10px] font-medium">Home</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="solutions-and-services.html">
+                <span class="material-icons-outlined text-xl">settings_suggest</span>
+                <span class="text-[10px] font-medium">Services</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="insights.html">
+                <span class="material-icons-outlined text-xl">insights</span>
+                <span class="text-[10px] font-medium">Insights</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="support-and-engagement.html">
+                <span class="material-icons-outlined text-xl">support_agent</span>
+                <span class="text-[10px] font-medium">Support</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="connect.html">
+                <span class="material-icons-outlined text-xl">mail_outline</span>
+                <span class="text-[10px] font-medium">Connect</span>
+            </a>
+        </div>
+    </div>
+    <main class="pt-16 pb-20">
+        <section class="hero-gradient relative h-[85vh] flex flex-col justify-center px-6 text-white overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-[100px] -mr-32 -mt-32 rounded-full"></div>
+            <div class="relative z-10 space-y-6">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-semibold tracking-wide">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                    Your Trusted Solutions Partner
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight">
+                    Technology Consulting for <span class="text-primary">Secure, Scalable</span> Operations
+                </h1>
+                <p class="text-lg text-slate-300 font-light leading-relaxed max-w-lg">
+                    Empowering organizations with world-class tech infrastructure, strategic guidance, and innovative
+                    digital transformation.
+                </p>
+                <div class="pt-4">
+                    <a href="connect.html"
+                        class="w-[250px]  px-8 py-4 bg-primary text-black font-bold rounded-full shadow-lg shadow-primary/20 transition-transform active:scale-95 flex items-center justify-center gap-2">
+                        Consult with Us
+                        <span class="material-icons-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 px-6 bg-white dark:bg-background-dark">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <div class="space-y-2">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-primary">Who We Are</h2>
+                    <h3 class="text-3xl font-bold tracking-tight">Techbees Consulting Limited</h3>
+                </div>
+                <div class="prose prose-slate dark:prose-invert">
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        We are a technology consulting firm dedicated to bridging the gap between complex
+                        technical challenges and business success. As a <span class="text-primary font-semibold">Cloud
+                            Solutions Partner</span>, we bring deep expertise in cloud ecosystems, enterprise security,
+                        and scalable infrastructure.
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Our mission is to help local and international organizations leverage technology to drive
+                        efficiency and sustainable growth in an ever-evolving digital landscape.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4 pt-6">
+                    <div
+                        class="p-4 rounded-2xl bg-slate-50 dark:bg-card-dark border border-slate-100 dark:border-white/5">
+                        <p class="text-2xl font-bold text-primary">Trusted </p>
+                        <p class="text-xs text-slate-500 dark:text-slate-500 font-medium">Practices</p>
+                    </div>
+                    <div
+                        class="p-4 rounded-2xl bg-slate-50 dark:bg-card-dark border border-slate-100 dark:border-white/5">
+                        <p class="text-2xl font-bold text-primary">Authorized</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-500 font-medium">Technology Partner</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 px-6 bg-slate-50 dark:bg-black/40">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-center text-3xl font-bold mb-12">Core Values</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 flex flex-col items-center text-center group transition-colors hover:border-primary/30">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20">
+                            <span class="material-icons-outlined text-primary">lightbulb</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Clarity</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Simplifying complex tech for better
+                            decision-making.</p>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 flex flex-col items-center text-center group transition-colors hover:border-primary/30">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20">
+                            <span class="material-icons-outlined text-primary">security</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Security</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Protecting your data and digital assets at
+                            every layer.</p>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 flex flex-col items-center text-center group transition-colors hover:border-primary/30">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20">
+                            <span class="material-icons-outlined text-primary">visibility</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Transparency</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Honest communication and ethical
+                            consulting practices.</p>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 flex flex-col items-center text-center group transition-colors hover:border-primary/30">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20">
+                            <span class="material-icons-outlined text-primary">handshake</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Respect</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Valuing our clients, partners, and the
+                            community.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 px-6 bg-white dark:bg-background-dark">
+            <div class="max-w-2xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-2xl font-bold">Trusted Collaborators</h2>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mt-2">Helping diverse sectors thrive digitally
+                    </p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span
+                        class="px-5 py-3 rounded-xl bg-slate-50 dark:bg-card-dark border border-slate-200 dark:border-white/10 text-sm font-semibold text-slate-600 dark:text-slate-300">NGOs
+                        &amp; Non-Profits</span>
+                    <span
+                        class="px-5 py-3 rounded-xl bg-slate-50 dark:bg-card-dark border border-slate-200 dark:border-white/10 text-sm font-semibold text-slate-600 dark:text-slate-300">Small-Medium
+                        Businesses</span>
+                    <span
+                        class="px-5 py-3 rounded-xl bg-slate-50 dark:bg-card-dark border border-slate-200 dark:border-white/10 text-sm font-semibold text-slate-600 dark:text-slate-300">Professional
+                        Services</span>
+                    <span
+                        class="px-5 py-3 rounded-xl bg-slate-50 dark:bg-card-dark border border-slate-200 dark:border-white/10 text-sm font-semibold text-slate-600 dark:text-slate-300">Financial
+                        Institutions</span>
+                </div>
+            </div>
+        </section>
+        <footer class="pt-16 pb-32 px-6 bg-slate-900 text-slate-300">
+            <div class="max-w-2xl mx-auto space-y-12">
+                <div class="flex flex-col gap-8">
+                    <div class="space-y-4">
+                        <img alt="Tech-Bees Logo" class="h-[100px] brightness-200" src="assets/tech_bees.png" />
+                        <p class="text-xs text-slate-400">RC Number: 1813928</p>
+                    </div>
+                    <div class="grid grid-cols-1 gap-8">
+                        <div class="space-y-4">
+                            <h5 class="text-white font-bold text-sm tracking-widest uppercase">Contact Us</h5>
+                            <div class="space-y-3">
+                                <a class="flex items-center gap-3 text-sm hover:text-primary transition-colors"
+                                    href="tel:+234000000000">
+                                    <span class="material-icons-outlined text-primary text-sm">phone</span>
+                                    +234 704 744 0685
+                                </a>
+                                <a class="flex items-center gap-3 text-sm hover:text-primary transition-colors"
+                                    href="mailto:hello@techbees.com">
+                                    <span class="material-icons-outlined text-primary text-sm">email</span>
+                                    servicedesk@techbeesconsulting.com
+                                </a>
+                                <div class="flex items-start gap-3 text-sm leading-relaxed">
+                                    <span
+                                        class="material-icons-outlined text-primary text-sm shrink-0 mt-0.5">location_on</span>
+                                    Shomolu, Lagos, Nigeria
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+                            <h5 class="text-white font-bold text-sm tracking-widest uppercase mb-3">Disclaimer: What We
+                                Don't Do</h5>
+                            <p class="text-xs text-slate-400 leading-relaxed italic">
+                                Techbees Consulting Limited does not engage in unauthorized software distribution. We
+                                are strictly a professional technology consulting and strategic solutions firm.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-8 border-t border-white/5 text-center">
+                    <p class="text-[10px] text-slate-500 tracking-widest">
+                        © 2026 Techbees Consulting Limited. All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Theme Toggle Button -->
+    <button
+        class="fixed bottom-24 right-6 bg-white dark:bg-card-dark shadow-lg border border-slate-200 dark:border-white/10 w-12 h-12 rounded-full flex items-center justify-center z-40 md:bottom-6"
+        onclick="toggleTheme()">
+        <span class="material-icons-outlined dark:hidden text-slate-600">dark_mode</span>
+        <span class="material-icons-outlined hidden dark:block text-primary">light_mode</span>
+    </button>
+    <script>
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+
+        // Mobile menu toggle functionality
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('show');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('show');
+            });
+        });
+
+        // Close mobile menu when clicking outside of it
+        document.addEventListener('click', function (event) {
+            if (!mobileMenuBtn.contains(event.target) && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('show');
+            }
+        });
+    </script>
+
+</body>
+
+</html>

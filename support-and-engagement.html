@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Support &amp; Engagement | Techbees Consulting</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFD700",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#0A0A0A",
+                        "card-dark": "#161616",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .mobile-menu {
+            transition: all 0.3s ease-in-out;
+        }
+
+        .mobile-menu.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .mobile-menu.show {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden selection:bg-primary/30 transition-colors duration-300">
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 glass-nav bg-white/80 dark:bg-black/80 border-b border-slate-200 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between relative">
+            <div class="flex items-center gap-2 w-40">
+                <img alt="Tech-Bees Logo" class="h-[100px] w-auto" src="assets/tech_bees.png" />
+            </div>
+
+            <!-- Desktop Navigation Menu -->
+            <div class="hidden md:flex gap-8 items-center justify-center flex-1">
+                <a href="index.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">Home</a>
+                <a href="solutions-and-services.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">Solutions
+                    & Services</a>
+                <a href="insights.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">Insights</a>
+                <a href="support-and-engagement.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">Support
+                    & Engagement</a>
+                <a href="connect.html"
+                    class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors">Connect</a>
+            </div>
+
+            <!-- Right Spacer for Desktop Centering -->
+            <div class="hidden md:block w-40"></div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn"
+                class="md:hidden p-2 text-slate-600 dark:text-slate-400 hover:text-primary transition-colors">
+                <span class="material-icons-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobile-menu"
+        class="mobile-menu hidden fixed top-16 left-0 right-0 z-40 bg-white dark:bg-card-dark border-b border-slate-200 dark:border-white/10 md:hidden">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-2">
+            <a href="index.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">Home</a>
+            <a href="solutions-and-services.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">Solutions
+                & Services</a>
+            <a href="insights.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">Insights</a>
+            <a href="support-and-engagement.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">Support
+                & Engagement</a>
+            <a href="connect.html"
+                class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/10 hover:text-primary transition-colors font-medium">Connect</a>
+        </div>
+    </div>
+
+    <main class="pt-24 pb-32 px-5 max-w-7xl mx-auto">
+        <section class="mb-10 text-center">
+            <h1 class="text-3xl font-bold tracking-tight mb-3">Support &amp; Engagement</h1>
+            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                Tailored technology consulting models designed to scale with your business needs.
+            </p>
+        </section>
+        <section class="mb-12">
+            <div class="flex items-center text-center justify-between mb-4">
+                <h2 class="text-xl font-bold flex items-center">
+                    <span class="material-icons-round text-primary ml-2">verified</span>
+                    Support Tiers
+                </h2>
+                <span class="text-xs font-medium text-slate-400 uppercase tracking-widest"></span>
+            </div>
+            <div class="flex md:justify-center overflow-x-auto space-x-4 no-scrollbar pb-4 -mx-1 px-1">
+                <div
+                    class="min-w-[280px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 rounded-3xl shadow-sm">
+                    <div
+                        class="w-10 h-10 bg-orange-100 dark:bg-orange-900/30 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-icons-round text-orange-600 dark:text-orange-400">workspace_premium</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-4">Bronze</h3>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">Service Hours</span>
+                            <span class="font-medium">9/5 Support</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P1 Response</span>
+                            <span class="font-medium">4 Hours</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P2 Response</span>
+                            <span class="font-medium">8 Hours</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full py-3 rounded-2xl bg-slate-100 dark:bg-slate-800 font-semibold text-sm transition-active active:scale-95">Select
+                        Bronze</button>
+                </div>
+                <div
+                    class="min-w-[280px] bg-white dark:bg-slate-900 border-2 border-primary p-6 rounded-3xl shadow-xl relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 bg-primary text-slate-900 text-[10px] font-bold px-3 py-1 rounded-bl-xl">
+                        POPULAR</div>
+                    <div
+                        class="w-10 h-10 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-icons-round text-slate-400">stars</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-4">Silver</h3>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">Service Hours</span>
+                            <span class="font-medium">24/5 Support</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P1 Response</span>
+                            <span class="font-medium">2 Hours</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P2 Response</span>
+                            <span class="font-medium">4 Hours</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full py-3 rounded-2xl bg-primary text-slate-900 font-bold text-sm shadow-lg shadow-primary/20 transition-active active:scale-95">Select
+                        Silver</button>
+                </div>
+                <div
+                    class="min-w-[280px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 rounded-3xl shadow-sm">
+                    <div
+                        class="w-10 h-10 bg-yellow-100 dark:bg-yellow-900/30 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-icons-round text-primary">emoji_events</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-4">Gold</h3>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">Service Hours</span>
+                            <span class="font-medium">24/7</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P1 Response</span>
+                            <span class="font-medium">1 Hour</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-500">P2 Response</span>
+                            <span class="font-medium">2 Hours</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full py-3 rounded-2xl bg-slate-100 dark:bg-slate-800 font-semibold text-sm transition-active active:scale-95">Select
+                        Gold</button>
+                </div>
+            </div>
+        </section>
+        <section class="mb-12">
+            <h2 class="text-xl font-bold flex items-center mb-6">
+                <span class="material-icons-round text-primary mr-2">handshake</span>
+                Engagement Models
+            </h2>
+            <div class="grid gap-4">
+                <div
+                    class="group bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200 dark:border-slate-800 flex items-start space-x-4 transition-all hover:border-primary/50">
+                    <div
+                        class="mt-1 w-12 h-12 shrink-0 bg-blue-50 dark:bg-blue-900/20 rounded-2xl flex items-center justify-center">
+                        <span class="material-icons-round text-blue-500">schedule</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-base">Time &amp; Materials</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Flexible hourly billing ideal for
+                            projects with evolving requirements.</p>
+                    </div>
+                </div>
+                <div
+                    class="group bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200 dark:border-slate-800 flex items-start space-x-4 transition-all hover:border-primary/50">
+                    <div
+                        class="mt-1 w-12 h-12 shrink-0 bg-green-50 dark:bg-green-900/20 rounded-2xl flex items-center justify-center">
+                        <span class="material-icons-round text-green-500">payments</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-base">Fixed Price</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Defined deliverables and budget.
+                            Perfect for well-scoped objectives.</p>
+                    </div>
+                </div>
+                <div
+                    class="group bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200 dark:border-slate-800 flex items-start space-x-4 transition-all hover:border-primary/50">
+                    <div
+                        class="mt-1 w-12 h-12 shrink-0 bg-purple-50 dark:bg-purple-900/20 rounded-2xl flex items-center justify-center">
+                        <span class="material-icons-round text-purple-500">settings_suggest</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-base">Managed Services</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">End-to-end operational responsibility
+                            with dedicated core teams.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section
+            class="mb-10 p-6 bg-slate-100 dark:bg-slate-800/50 rounded-[32px] border border-slate-200 dark:border-slate-800">
+            <h2 class="text-xl font-bold mb-6 flex items-center">
+                <span class="material-icons-round text-primary mr-2">gavel</span>
+                Compliance &amp; Governance
+            </h2>
+            <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                        <span class="material-icons-round text-primary text-[18px]">lock</span>
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold">MFA-First Strategy</h5>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Mandatory Multi-Factor
+                            Authentication for all access points.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                        <span class="material-icons-round text-primary text-[18px]">admin_panel_settings</span>
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold">RBAC Implementation</h5>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Role-Based Access Control ensuring
+                            least privilege access.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                        <span class="material-icons-round text-primary text-[18px]">history_edu</span>
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold">Standardized NDAs</h5>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Institutional grade data protection
+                            agreements for all engagements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div
+        class="fixed bottom-16 md:bottom-0 left-0 right-0 w-full p-6 bg-background-light/90 dark:bg-background-dark/90 ios-blur border-t border-slate-200 dark:border-slate-800 z-40">
+        <a href="connect.html"
+            class="w-full max-w-3xl mx-auto text-center block bg-primary hover:bg-primary/90 text-slate-900 font-bold py-4 rounded-2xl shadow-lg transition-all transform active:scale-[0.98]">
+            Find the Right Plan for Your Business
+        </a>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <div
+        class="fixed bottom-0 left-0 right-0 z-50 glass-nav bg-white/90 dark:bg-black/90 border-t border-slate-200 dark:border-white/10 md:hidden">
+        <div class="flex justify-around items-center h-16 px-6">
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="index.html">
+                <span class="material-icons-outlined text-xl">home</span>
+                <span class="text-[10px] font-medium">Home</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="solutions-and-services.html">
+                <span class="material-icons-outlined text-xl">settings_suggest</span>
+                <span class="text-[10px] font-medium">Services</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="insights.html">
+                <span class="material-icons-outlined text-xl">insights</span>
+                <span class="text-[10px] font-medium">Insights</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-primary hover:text-primary/80 transition-colors"
+                href="support-and-engagement.html">
+                <span class="material-icons-outlined text-xl">support_agent</span>
+                <span class="text-[10px] font-medium">Support</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors"
+                href="connect.html">
+                <span class="material-icons-outlined text-xl">mail_outline</span>
+                <span class="text-[10px] font-medium">Connect</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button
+        class="fixed bottom-24 right-6 bg-white dark:bg-card-dark shadow-lg border border-slate-200 dark:border-white/10 w-12 h-12 rounded-full flex items-center justify-center z-40 md:bottom-6"
+        onclick="toggleTheme()">
+        <span class="material-icons-outlined dark:hidden text-slate-600">dark_mode</span>
+        <span class="material-icons-outlined hidden dark:block text-primary">light_mode</span>
+    </button>
+    <script>
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('show');
+        });
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('show');
+            });
+        });
+        document.addEventListener('click', function (event) {
+            if (!mobileMenuBtn.contains(event.target) && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+
+</html>
